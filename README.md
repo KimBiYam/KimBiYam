@@ -12,16 +12,6 @@
 
 
 
-<div align="center">
-
-  ### 📝 Blog
-
-  <a href="https://kimbiyam.me">
-    <img src="https://img.shields.io/badge/KimBiYam.log-E2E8F0?style=flat-square&link=https://kimbiyam.me"/>
-  </a>
-
-</div>
-
 <br>
 
 
